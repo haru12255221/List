@@ -1,0 +1,36 @@
+<meta charset="UTF-8" />
+<title>Want to List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=M+PLUS+1p:wght@400;500&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<header>
+  <div class="header-top">
+    <div class="header-text">
+      <h1>やりたいことリスト</h1>
+    </div>
+    <select id="palette-select" class="palette-select"></select>
+  </div>
+  <input id="search-input" class="search-input" type="search" placeholder="検索(タイトル・場所・コメント)" />
+</header>
+
+<div id="map"></div>
+
+<button id="reorder-done" class="reorder-done" onclick="exitReorderMode()" hidden>完了</button>
+
+<main id="list"></main>
+
+<div id="photo-modal" class="photo-modal" onclick="closePhotoModal()">
+  <button class="modal-nav modal-prev" onclick="modalPrev(event)"></button>
+  <img id="photo-modal-img" src="" alt="" onclick="event.stopPropagation()" />
+  <button class="modal-nav modal-next" onclick="modalNext(event)"></button>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data/items.js"></script>
+<script src="app.js"></script>
